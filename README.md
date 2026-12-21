@@ -1,115 +1,133 @@
+<a href="https://www.daniellubiejewski.com"><img src="assets/profile/engineering-banner.webp" alt="Daniel Lubiejewski — Beyond code. Engineered for impact. Software engineering, architecture and digital products." width="100%"></a>
 
 <p align="center">
-  <img src="meSmaller.png" width="150" alt="Daniel Lubiejewski"/>
-</p>
-
-<h1 align="center">Daniel Lubiejewski</h1>
-
-<p align="center">
-  Software Engineer | Full-Stack Developer | MSc Software Engineering Student
+  <strong>Software Engineer · Full-Stack Developer · MSc Software Engineering Student</strong><br>
+  First-Class BSc (Hons) Computing · United Kingdom
 </p>
 
 <p align="center">
-  First-Class BSc (Hons) Computing · Harlow, United Kingdom
+  <a href="https://www.daniellubiejewski.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/daniel-lubiejewski"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.codeconsultingstudio.com"><strong>Code Consulting Studio</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://www.daniellubiejewski.com">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/daniel-lubiejewski">LinkedIn</a> •
-  <a href="mailto:LubiejewskiDaniel@gmail.com">Contact</a>
-</p>
+## Engineering Profile
 
----
+I am a Software Engineer with a First-Class BSc (Hons) in Computing, currently pursuing an MSc in Software Engineering at the University of Hertfordshire.
 
-## About Me
+My work combines full-stack development, software architecture, security, accessibility and research. I enjoy turning complex problems into practical digital solutions, with equal attention to how software is built, experienced and maintained.
 
-I enjoy building software that solves real problems and understanding how systems work beyond the code itself.
+**Open to software engineering, full-stack, backend and software testing opportunities in the UK.**
 
-I graduated with a First-Class BSc (Hons) in Computing and am currently studying for an MSc in Software Engineering at the University of Hertfordshire.
+## Featured Engineering Work
 
-My interests include full-stack development, software architecture, cybersecurity, digital accessibility and software quality.
+<table>
+  <tr>
+    <td width="128"><img src="assets/profile/dual-layer-vault.webp" width="112" alt="Illustration of a dual-layer secure vault"></td>
+    <td>
+      <strong>Dual-Layer Vault</strong><br>
+      <em>Security Engineering · Academic Research</em><br>
+      A research-driven application exploring controlled disclosure and coercion-resistant access to sensitive personal data. The prototype was evaluated in a task-based study with 33 participants.<br>
+      <sub>Next.js · Firebase · Vercel</sub><br>
+      <a href="https://github.com/lubiejewskidaniel/dual-layer-vault">Source Code</a> · <a href="https://dual-layer-vault.vercel.app/">Live Prototype</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="128"><img src="assets/profile/4learn.webp" width="112" alt="Illustration of accessible digital learning"></td>
+    <td>
+      <strong>4Learn</strong><br>
+      <em>Responsible Technology · Accessibility</em><br>
+      A collaborative MSc project focused on accessible digital education. My contribution covered the shared architecture, accessibility, privacy preferences and quality evaluation. Four individually tested pages achieved 100/100 in Lighthouse accessibility; this does not establish full WCAG conformance.<br>
+      <sub>HTML · CSS · JavaScript</sub><br>
+      <a href="https://github.com/lubiejewskidaniel/RT2Pro">Source Code</a> · <a href="https://lubiejewskidaniel.github.io/RT2Pro/">Live Application</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="128"><img src="assets/profile/property-leads.webp" width="112" alt="Illustration of property and architectural models"></td>
+    <td>
+      <strong>Property Lead Management System</strong><br>
+      <em>Software Engineering · Agile Delivery</em><br>
+      A cloud application developed for a real client in the property sector. I led a five-person Agile development team, combining project coordination, architectural decisions and full-stack development.<br>
+      <sub>Software Architecture · Agile Delivery · Team Collaboration</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="128"><img src="assets/profile/community-pharmacies.webp" width="112" alt="Illustration of pharmacy inventory and ordering"></td>
+    <td>
+      <strong>Community Pharmacies Online Ordering Platform</strong><br>
+      <em>Full-Stack Development · Transactional Systems</em><br>
+      A multi-role ordering platform featuring stock management, transactional checkout and geographical pharmacy discovery.<br>
+      <sub>Next.js · React · Firebase · Firestore · Leaflet</sub><br>
+      <a href="https://github.com/lubiejewskidaniel/CPOOP">Source Code</a>
+    </td>
+  </tr>
+</table>
 
-I am currently open to software engineering, full-stack development, backend development and software testing opportunities in the UK.
+## What I'm Building
 
-## Selected Projects
+<table>
+  <tr>
+    <td width="128"><img src="assets/profile/code-consulting-studio.webp" width="112" alt="Illustration of modular software architecture"></td>
+    <td>
+      <strong>Code Consulting Studio</strong> · <em>Website live · Pre-launch</em><br>
+      A bilingual software and digital services platform incorporating AI-assisted content intelligence and human-controlled editorial workflows.<br>
+      <sub>Next.js · React · TypeScript · Supabase · PostgreSQL</sub><br>
+      <a href="https://www.codeconsultingstudio.com">codeconsultingstudio.com</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="128"><img src="assets/profile/brainleague.webp" width="112" alt="Illustration of competitive mathematics"></td>
+    <td>
+      <strong>BrainLeague</strong> · <em>In development</em><br>
+      A competitive mathematics platform combining interactive learning, real-time multiplayer challenges and progression systems.
+    </td>
+  </tr>
+  <tr>
+    <td width="128"><img src="assets/profile/takblisko.webp" width="112" alt="Illustration of local discovery and a community map pin"></td>
+    <td>
+      <strong>TakBlisko</strong> · <em>In development · Early-access website</em><br>
+      A location-based digital platform designed to connect communities, local businesses and services across Poland.<br>
+      <a href="https://www.takblisko.pl">takblisko.pl</a>
+    </td>
+  </tr>
+</table>
 
-### Dual-Layer Vault
+## Technical Expertise
 
-A research-driven web application exploring controlled disclosure of sensitive personal data through a dual-layer access architecture.
+| Area | Technologies and practices |
+| --- | --- |
+| Languages | TypeScript · JavaScript · Java · Python · SQL · HTML · CSS |
+| Frameworks & Backend | React · Next.js · Node.js · Express · REST APIs |
+| Data & Infrastructure | PostgreSQL · Supabase · Firebase · Firestore · MySQL · SQLite · Linux · Nginx · Vercel |
+| Engineering Practices | Git · GitHub · Jira · Agile · Automated and Manual Testing · CI/CD · Accessibility Evaluation · Secure Development |
 
-The project combines user-centred security, authentication, access control and software engineering research. The prototype was evaluated through a task-based study involving 33 participants.
+## Research & Education
 
-**Technologies:** Next.js, Firebase, Vercel
+**University of Hertfordshire**  
+MSc Software Engineering · 2026–Present
 
-[Live Research Prototype](https://dual-layer-vault.vercel.app/)
+**Solent University**  
+BSc (Hons) Computing · First-Class Honours · 2026
 
----
-
-### 4Learn — Accessible Educational Platform
-
-An educational web application developed as part of my MSc in Software Engineering.
-
-My contribution focused on the shared application architecture, accessibility features, privacy preferences and software quality evaluation.
-
-Four individually tested pages achieved a Lighthouse accessibility score of 100/100, alongside manual accessibility testing. This does not establish full WCAG conformance.
-
-**Technologies:** HTML, CSS, JavaScript
-
----
-
-### Property Lead Management System
-
-A cloud-based application developed for a real client in the property sector.
-
-I led a five-person Agile development team, combining project coordination, architectural decisions and full-stack development throughout the project lifecycle.
-
-**Focus:** Software architecture, Agile delivery, full-stack development and team collaboration.
-
----
-
-### Community Pharmacies Online Ordering Platform
-
-A full-stack application supporting multiple user roles, authentication and real-time stock management.
-
-**Technologies:** Next.js, React, Firebase, Firestore, Leaflet
-
-[Live Demo](https://cpoop-8hfs26m59-daniels-projects-536097e1.vercel.app/) • [Repository](https://github.com/lubiejewskidaniel/CPOOP)
-
-## Research
+### Research
 
 **Controlled Disclosure in Coercion-Prone Personal Data Management Systems: Design and Evaluation of a Dual-Layer Access Architecture**
 
-Accepted with minor revisions for presentation at IEEE IGNITE 2.0 (2026). Subsequently withdrawn before publication.
+Accepted with minor revisions for presentation at IEEE IGNITE 2.0 (2026); subsequently withdrawn before publication.
 
-Research interests:
+Research interests include coercion-resistant access architectures, user-centred security, digital privacy, software architecture, usability and responsible technology.
 
-- Coercion-resistant access architectures
-- User-centred security
-- Digital privacy and responsible technology
-- Software architecture and usability
+## Engineering Principles
 
-## Technical Skills
-
-| Area | Technologies |
-|---|---|
-| Languages | JavaScript, TypeScript, Java, Python, SQL |
-| Frontend | React, Next.js, HTML, CSS |
-| Backend | Node.js, Express, REST APIs |
-| Databases | MySQL, SQLite, Firestore, Supabase |
-| Cloud & Deployment | Firebase, Vercel |
-| Development Tools | Git, GitHub, Jira |
-| Quality & Testing | Manual testing, accessibility evaluation, Lighthouse |
-
-## Education
-
-**University of Hertfordshire**  
-MSc Software Engineering | 2026–Present
-
-**Solent University**  
-BSc (Hons) Computing | First-Class Honours | 2026
+| Principle | Approach |
+| --- | --- |
+| Architecture | Design for maintainability. |
+| Security | Protect by design. |
+| Accessibility | Build for diverse users. |
+| Quality | Validate through evidence. |
 
 ## Let's Connect
 
-I am always interested in connecting with people working on software engineering, research and innovative technology.
+I welcome conversations about software engineering, responsible technology, digital products, research and new opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/daniel-lubiejewski) • [Portfolio](https://www.daniellubiejewski.com)
+[Personal Portfolio](https://www.daniellubiejewski.com) · [LinkedIn](https://www.linkedin.com/in/daniel-lubiejewski) · [Code Consulting Studio](https://www.codeconsultingstudio.com)

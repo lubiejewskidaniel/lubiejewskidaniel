@@ -29,7 +29,7 @@ My work combines full-stack development, software architecture, security, access
       <em>Security Engineering · Academic Research</em><br>
       A research-driven application exploring controlled disclosure and coercion-resistant access to sensitive personal data. The prototype was evaluated in a task-based study with 33 participants.<br>
       <sub>Next.js · Firebase · Vercel</sub><br>
-      <a href="https://github.com/lubiejewskidaniel/dual-layer-vault">Source Code</a> · <a href="https://dual-layer-vault.vercel.app/">Live Prototype</a>
+      <a href="https://github.com/lubiejewskidaniel/dual-layer-vault"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a> &nbsp; <a href="https://dual-layer-vault.vercel.app/"><img src="project-button-prototype.svg" alt="Live Prototype" width="142" height="30"></a>
     </td>
   </tr>
   <tr>
@@ -39,7 +39,7 @@ My work combines full-stack development, software architecture, security, access
       <em>Responsible Technology · Accessibility</em><br>
       A collaborative MSc project focused on accessible digital education. My contribution covered the shared architecture, accessibility, privacy preferences and quality evaluation. Four individually tested pages achieved 100/100 in Lighthouse accessibility; this does not establish full WCAG conformance.<br>
       <sub>HTML · CSS · JavaScript</sub><br>
-      <a href="https://github.com/lubiejewskidaniel/RT2Pro">Source Code</a> · <a href="https://lubiejewskidaniel.github.io/RT2Pro/">Live Application</a>
+      <a href="https://github.com/lubiejewskidaniel/RT2Pro"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a> &nbsp; <a href="https://lubiejewskidaniel.github.io/RT2Pro/"><img src="project-button-application.svg" alt="Live Application" width="154" height="30"></a>
     </td>
   </tr>
   <tr>
@@ -58,7 +58,7 @@ My work combines full-stack development, software architecture, security, access
       <em>Full-Stack Development · Transactional Systems</em><br>
       A multi-role ordering platform featuring stock management, transactional checkout and geographical pharmacy discovery.<br>
       <sub>Next.js · React · Firebase · Firestore · Leaflet</sub><br>
-      <a href="https://github.com/lubiejewskidaniel/CPOOP">Source Code</a>
+      <a href="https://github.com/lubiejewskidaniel/CPOOP"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a>
     </td>
   </tr>
 </table>
@@ -72,7 +72,7 @@ My work combines full-stack development, software architecture, security, access
       <strong>Code Consulting Studio</strong> · <em>Website live · Pre-launch</em><br>
       A bilingual software and digital services platform incorporating AI-assisted content intelligence and human-controlled editorial workflows.<br>
       <sub>Next.js · React · TypeScript · Supabase · PostgreSQL</sub><br>
-      <a href="https://www.codeconsultingstudio.com">codeconsultingstudio.com</a>
+      <a href="https://www.codeconsultingstudio.com"><img src="project-button-website.svg" alt="Live Website" width="132" height="30"></a>
     </td>
   </tr>
   <tr>
@@ -87,7 +87,7 @@ My work combines full-stack development, software architecture, security, access
     <td>
       <strong>TakBlisko</strong> · <em>In development · Early-access website</em><br>
       A location-based digital platform designed to connect communities, local businesses and services across Poland.<br>
-      <a href="https://www.takblisko.pl">takblisko.pl</a>
+      <a href="https://www.takblisko.pl"><img src="project-button-website.svg" alt="Live Website" width="132" height="30"></a>
     </td>
   </tr>
 </table>

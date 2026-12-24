@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.daniellubiejewski.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/daniel-lubiejewski"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.codeconsultingstudio.com"><strong>Code Consulting Studio</strong></a>
+  <a href="https://www.daniellubiejewski.com"><img src="profile-button-portfolio.svg" alt="Portfolio" width="150" height="44"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/daniel-lubiejewski"><img src="profile-button-linkedin.svg" alt="LinkedIn" width="150" height="44"></a> &nbsp;
+  <a href="https://www.codeconsultingstudio.com"><img src="profile-button-ccs.svg" alt="Code Consulting Studio" width="240" height="44"></a>
 </p>
 
 ## Engineering Profile

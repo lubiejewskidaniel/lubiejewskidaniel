@@ -119,12 +119,34 @@ Research interests include coercion-resistant access architectures, user-centred
 
 ## Engineering Principles
 
-| Principle | Approach |
-| --- | --- |
-| Architecture | Design for maintainability. |
-| Security | Protect by design. |
-| Accessibility | Build for diverse users. |
-| Quality | Validate through evidence. |
+<div align="center">
+  <table align="center">
+    <thead>
+      <tr>
+        <th align="left">Engineering Principle</th>
+        <th align="left">How I Apply It</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Architecture &amp; Maintainability</strong></td>
+        <td>Design modular systems with clear boundaries and long-term maintainability in mind.</td>
+      </tr>
+      <tr>
+        <td><strong>Security &amp; Privacy by Design</strong></td>
+        <td>Consider threat models, access controls and data protection from the outset.</td>
+      </tr>
+      <tr>
+        <td><strong>Accessibility &amp; Inclusive Design</strong></td>
+        <td>Build interfaces for diverse users, with clear navigation and accessible interaction.</td>
+      </tr>
+      <tr>
+        <td><strong>Quality &amp; Evidence</strong></td>
+        <td>Validate decisions through testing, critical evaluation and measurable evidence.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 ## Let's Connect
 

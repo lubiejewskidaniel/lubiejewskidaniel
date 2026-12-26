@@ -152,4 +152,8 @@ Research interests include coercion-resistant access architectures, user-centred
 
 I welcome conversations about software engineering, responsible technology, digital products, research and new opportunities.
 
-[Personal Portfolio](https://www.daniellubiejewski.com) · [LinkedIn](https://www.linkedin.com/in/daniel-lubiejewski) · [Code Consulting Studio](https://www.codeconsultingstudio.com)
+<p align="center">
+  <a href="https://www.daniellubiejewski.com"><img src="profile-button-portfolio.svg" alt="Portfolio" width="150" height="44"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/daniel-lubiejewski"><img src="profile-button-linkedin.svg" alt="LinkedIn" width="150" height="44"></a> &nbsp;
+  <a href="https://www.codeconsultingstudio.com"><img src="profile-button-ccs.svg" alt="Code Consulting Studio" width="240" height="44"></a>
+</p>

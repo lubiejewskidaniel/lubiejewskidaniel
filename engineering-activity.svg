@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="220" viewBox="0 0 780 220" role="img"><title>Public GitHub activity</title><rect x="1" y="1" width="778" height="218" rx="16" fill="#0d1016" stroke="#64513f"/><g font-family="Arial, Helvetica, sans-serif">
+<rect x="14" y="14" width="244" height="92" rx="9" fill="#171b23" stroke="#35312e"/><text x="136" y="53" text-anchor="middle" font-size="30" font-weight="bold" fill="#dfbb93">—</text><text x="136" y="80" text-anchor="middle" font-size="14" fill="#e8e1d8">Public repositories</text>
+<rect x="268" y="14" width="244" height="92" rx="9" fill="#171b23" stroke="#35312e"/><text x="390" y="53" text-anchor="middle" font-size="30" font-weight="bold" fill="#dfbb93">—</text><text x="390" y="80" text-anchor="middle" font-size="14" fill="#e8e1d8">Stars received</text>
+<rect x="522" y="14" width="244" height="92" rx="9" fill="#171b23" stroke="#35312e"/><text x="644" y="53" text-anchor="middle" font-size="30" font-weight="bold" fill="#dfbb93">14</text><text x="644" y="80" text-anchor="middle" font-size="14" fill="#e8e1d8">Followers</text>
+<text x="22" y="130" font-size="14" font-weight="bold" fill="#dfbb93">Primary languages · public non-fork repositories</text>
+<text x="22" y="160" font-size="13" fill="#e8e1d8">Waiting for the first successful public-data refresh.</text><text x="22" y="202" font-size="11" fill="#a7a4a0">No private repository data is requested or displayed.</text>
+</g></svg>

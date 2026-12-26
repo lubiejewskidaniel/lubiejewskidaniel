@@ -19,6 +19,12 @@ My work combines full-stack development, software architecture, security, access
 
 **Open to software engineering, full-stack, backend and software testing opportunities in the UK.**
 
+## Engineering Highlights
+
+<p align="center"><img src="engineering-highlights.svg" alt="First-Class BSc Honours; led 5 developers; evaluated a prototype with 33 participants; 100/100 Lighthouse accessibility on 4 individually tested pages" width="100%"></p>
+
+<sub>Lighthouse results refer to individually tested pages and do not establish full WCAG conformance.</sub>
+
 ## Featured Engineering Work
 
 <table>
@@ -92,7 +98,14 @@ My work combines full-stack development, software architecture, security, access
   </tr>
 </table>
 
-## Technical Expertise
+## Technology Ecosystem
+
+<p align="center"><img src="technology-ecosystem.svg" alt="Frontend: TypeScript, JavaScript, React, Next.js, HTML5, CSS. Backend and data: Node.js, Java, Python, PostgreSQL, Supabase, Firebase. Tools: Git, GitHub, Linux, Nginx, Docker, Vercel." width="100%"></p>
+
+<details>
+<summary>Full technical expertise and engineering practices</summary>
+
+
 
 | Area | Technologies and practices |
 | --- | --- |
@@ -100,6 +113,14 @@ My work combines full-stack development, software architecture, security, access
 | Frameworks & Backend | React · Next.js · Node.js · Express · REST APIs |
 | Data & Infrastructure | PostgreSQL · Supabase · Firebase · Firestore · MySQL · SQLite · Linux · Nginx · Vercel |
 | Engineering Practices | Git · GitHub · Jira · Agile · Automated and Manual Testing · CI/CD · Accessibility Evaluation · Secure Development |
+
+</details>
+
+## Engineering Activity
+
+<p align="center"><a href="https://github.com/lubiejewskidaniel?tab=repositories"><img src="engineering-activity.svg" width="100%" alt="Public GitHub repository, star and follower statistics"></a></p>
+
+<sub>Public GitHub data only. See the [native contribution graph](https://github.com/lubiejewskidaniel#js-contribution-activity-description) for activity history.</sub>
 
 ## Research & Education
 
@@ -147,6 +168,27 @@ Research interests include coercion-resistant access architectures, user-centred
     </tbody>
   </table>
 </div>
+
+## Latest Engineering Articles
+
+<!-- ARTICLES:START -->
+<table align="center">
+  <tr>
+    <td width="144"><a href="https://codeconsultingstudio.com/insights/claude-is-more-than-a-chatbot-what-it-s-actually-useful-for-in-2026"><img src="https://rfzamxrokrosujwjnkal.supabase.co/storage/v1/object/public/article-visuals/a4061371-8230-4fe5-b10f-0c8283d18b5d/2af4fe7d-2630-4e06-9fd4-6878aa34b076.png" width="128" alt="Article cover"></a></td>
+    <td><strong>Claude Is More Than a Chatbot: What It's Actually Useful For in 2026</strong><br>Practical ways to use AI assistants for documents, software and research.<br><a href="https://codeconsultingstudio.com/insights/claude-is-more-than-a-chatbot-what-it-s-actually-useful-for-in-2026"><img src="profile-button-article.svg" width="136" height="30" alt="Read Article"></a></td>
+  </tr>
+  <tr>
+    <td width="144"><a href="https://codeconsultingstudio.com/insights/ai-can-build-a-web-app-in-hours-but-can-you-trust-it-in-production"><img src="https://rfzamxrokrosujwjnkal.supabase.co/storage/v1/object/public/article-visuals/47d764d0-36e7-4302-a8f1-6e128f637226/0b10424b-7b55-4d47-9ef6-b3619ac67c3b.png" width="128" alt="Article cover"></a></td>
+    <td><strong>AI Can Build a Web App in Hours. But Can You Trust It in Production?</strong><br>Why a working prototype is not the same as secure, production-ready software.<br><a href="https://codeconsultingstudio.com/insights/ai-can-build-a-web-app-in-hours-but-can-you-trust-it-in-production"><img src="profile-button-article.svg" width="136" height="30" alt="Read Article"></a></td>
+  </tr>
+  <tr>
+    <td width="144"><a href="https://codeconsultingstudio.com/insights/google-is-changing-is-your-business-still-searchable"><img src="https://rfzamxrokrosujwjnkal.supabase.co/storage/v1/object/public/article-visuals/95628b39-c76e-4f75-b47f-a2462e37f304/e17f747e-5f18-4b7d-a717-60451a8e3.png" width="128" alt="Article cover"></a></td>
+    <td><strong>Google Is Changing. Is Your Business Still Searchable?</strong><br>Understanding visibility across traditional search and AI-powered discovery.<br><a href="https://codeconsultingstudio.com/insights/google-is-changing-is-your-business-still-searchable"><img src="profile-button-article.svg" width="136" height="30" alt="Read Article"></a></td>
+  </tr>
+</table>
+<!-- ARTICLES:END -->
+
+<p align="center"><a href="https://www.codeconsultingstudio.com/insights"><img src="profile-button-ccs.svg" alt="Browse all Code Consulting Studio insights" width="240" height="44"></a></p>
 
 ## Let's Connect
 

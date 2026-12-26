@@ -1,0 +1,43 @@
+name: Refresh public engineering profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-profile.yml'
+      - 'refresh-profile.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Refresh verified public data
+        id: refresh
+        run: python3 refresh-profile.py
+        continue-on-error: true
+      - name: Commit changed profile data only
+        run: |
+          git add -- README.md engineering-activity.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh public engineering profile'
+          git push origin HEAD:main
+      - name: Report incomplete refresh
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

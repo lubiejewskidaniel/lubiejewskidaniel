@@ -3,7 +3,8 @@ from collections import Counter
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, parse_qs, unquote
+from urllib.parse import urljoin, urlsplit, parse_qs, unquote, quote, urlencode
+from datetime import datetime, timezone
 from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
 import json, re, sys
 
@@ -46,9 +47,66 @@ def get_public_stats():
             break
     else:
         raise ValueError("Pagination limit exceeded")
-    return len(repos), sum(r.get("stargazers_count", 0) for r in repos), int(user["followers"]), Counter(r["language"] for r in repos if r.get("language") and not r.get("fork"))
+    months, counts = get_monthly_commits(repos)
+    return len(repos), sum(r.get("stargazers_count", 0) for r in repos), int(user["followers"]), Counter(r["language"] for r in repos if r.get("language") and not r.get("fork")), months, counts
 
-def activity_svg(repos=None, stars=None, followers=None, langs=None):
+def get_monthly_commits(repos, now=None):
+    """Count unique authored commits on default branches of owned public non-forks."""
+    now = now or datetime.now(timezone.utc)
+    month_index = now.year * 12 + now.month - 1
+    months = [f"{i // 12:04d}-{i % 12 + 1:02d}" for i in range(month_index - 11, month_index + 1)]
+    counts = dict.fromkeys(months, 0)
+    since = months[0] + "-01T00:00:00Z"
+    seen = set()
+    requests = 0
+    for repo in repos:
+        if repo.get("private") is not False or repo.get("fork") or repo.get("owner", {}).get("login","").lower() != USER:
+            continue
+        if repo.get("size") == 0 or (repo.get("pushed_at") and repo["pushed_at"] < since):
+            continue
+        name = quote(repo["name"], safe="")
+        for page in range(1, 21):
+            requests += 1
+            if requests > 45:
+                raise ValueError("Public API request budget exceeded")
+            query = urlencode({"author": USER, "since": since, "per_page": 100, "page": page})
+            batch = json.loads(fetch(f"https://api.github.com/repos/{USER}/{name}/commits?{query}"))
+            if not isinstance(batch, list):
+                raise ValueError("Invalid commits response")
+            for item in batch:
+                sha = item.get("sha")
+                author = item.get("author") or {}
+                stamp = item.get("commit", {}).get("committer", {}).get("date", "")
+                month = stamp[:7]
+                if author.get("login","").lower() == USER and sha and sha not in seen and month in counts:
+                    seen.add(sha)
+                    counts[month] += 1
+            if len(batch) < 100:
+                break
+        else:
+            raise ValueError("Commit pagination limit exceeded")
+    return months, [counts[m] for m in months]
+
+def monthly_chart(months, counts):
+    if len(months) != 12 or len(counts) != 12:
+        raise ValueError("Expected twelve months")
+    svg = ['<path d="M22 216H758" stroke="#35312e"/>',
+           '<text x="22" y="238" font-size="14" font-weight="bold" fill="#dfbb93">Development activity · monthly authored commits</text>',
+           '<text x="758" y="238" font-size="13" text-anchor="end" fill="#e8e1d8">' + str(sum(counts)) + ' total</text>']
+    peak = max(1, max(counts))
+    base = 368
+    svg.append(f'<path d="M22 {base}H758" stroke="#64513f"/>')
+    for i, (month, n) in enumerate(zip(months, counts)):
+        x = 29 + i * 61
+        height = 100 * n / peak
+        svg.append(f'<rect x="{x}" y="{base-height:.2f}" width="42" height="{max(height,1):.2f}" rx="3" fill="#b78b61"/>')
+        svg.append(f'<text x="{x+21}" y="{base-height-6:.2f}" text-anchor="middle" font-size="11" fill="#e8e1d8">{n}</text>')
+        label = datetime.strptime(month, "%Y-%m").strftime("%b")
+        svg.append(f'<text x="{x+21}" y="386" text-anchor="middle" font-size="11" fill="#e8e1d8">{label}</text>')
+    svg.append(f'<text x="22" y="409" font-size="11" fill="#a7a4a0">{months[0]} to {months[-1]} · UTC · current month to date · owned public non-forks, default branches only</text>')
+    return svg
+
+def activity_svg(repos=None, stars=None, followers=None, langs=None, months=None, counts=None):
     values = [(repos, "Public repositories"), (stars, "Stars received"), (followers, "Followers")]
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="780" height="220" viewBox="0 0 780 220" role="img"><title>Public GitHub activity</title><rect x="1" y="1" width="778" height="218" rx="16" fill="#0d1016" stroke="#64513f"/><g font-family="Arial, Helvetica, sans-serif">']
     for i, (value, label) in enumerate(values):
@@ -71,6 +129,9 @@ def activity_svg(repos=None, stars=None, followers=None, langs=None):
         svg.append('<text x="22" y="202" font-size="11" fill="#a7a4a0">Public source repositories only · counts of primary languages, not lines of code.</text>')
     else:
         svg.append('<text x="22" y="160" font-size="13" fill="#e8e1d8">Waiting for the first successful public-data refresh.</text><text x="22" y="202" font-size="11" fill="#a7a4a0">No private repository data is requested or displayed.</text>')
+    if months is not None and counts is not None:
+        svg[0] = svg[0].replace('height="220"','height="425"').replace('0 0 780 220','0 0 780 425').replace('height="218"','height="423"')
+        svg.extend(monthly_chart(months, counts))
     svg.append('</g></svg>')
     return "\n".join(svg)+"\n"
 

@@ -35,7 +35,7 @@ My work combines full-stack development, software architecture, security, access
       <em>Security Engineering · Academic Research</em><br>
       A research-driven application exploring controlled disclosure and coercion-resistant access to sensitive personal data. The prototype was evaluated in a task-based study with 33 participants.<br>
       <sub>Next.js · Firebase · Vercel</sub><br>
-      <a href="https://github.com/lubiejewskidaniel/dual-layer-vault"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a> &nbsp; <a href="https://dual-layer-vault.vercel.app/"><img src="project-button-prototype.svg" alt="Live Prototype" width="142" height="30"></a>
+      <a href="https://github.com/lubiejewskidaniel/dual-layer-vault"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a> &nbsp; <a href="https://dual-layer-vault.vercel.app/"><img src="project-button-prototype.svg" alt="Live Prototype" width="142" height="30"></a> &nbsp; <a href="https://codeconsultingstudio.com/work/dual-layer-vault"><img src="project-button-case-study.svg" alt="Case Study" width="132" height="30"></a>
     </td>
   </tr>
   <tr>
@@ -45,7 +45,7 @@ My work combines full-stack development, software architecture, security, access
       <em>Responsible Technology · Accessibility</em><br>
       A collaborative MSc project focused on accessible digital education. My contribution covered the shared architecture, accessibility, privacy preferences and quality evaluation. Four individually tested pages achieved 100/100 in Lighthouse accessibility; this does not establish full WCAG conformance.<br>
       <sub>HTML · CSS · JavaScript</sub><br>
-      <a href="https://github.com/lubiejewskidaniel/RT2Pro"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a> &nbsp; <a href="https://lubiejewskidaniel.github.io/RT2Pro/"><img src="project-button-application.svg" alt="Live Application" width="154" height="30"></a>
+      <a href="https://github.com/lubiejewskidaniel/RT2Pro-4Learn"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a> &nbsp; <a href="https://lubiejewskidaniel.github.io/RT2Pro/"><img src="project-button-application.svg" alt="Live Application" width="154" height="30"></a> &nbsp; <a href="https://github.com/lubiejewskidaniel/lubiejewskidaniel/blob/main/ENGINEERING-CASE-STUDIES.md#4learn"><img src="project-button-case-study.svg" alt="Case Study" width="132" height="30"></a>
     </td>
   </tr>
   <tr>
@@ -54,7 +54,8 @@ My work combines full-stack development, software architecture, security, access
       <strong>Property Lead Management System</strong><br>
       <em>Software Engineering · Agile Delivery</em><br>
       A cloud application developed for a real client in the property sector. I led a five-person Agile development team, combining project coordination, architectural decisions and full-stack development.<br>
-      <sub>Software Architecture · Agile Delivery · Team Collaboration</sub>
+      <sub>Software Architecture · Agile Delivery · Team Collaboration</sub><br>
+      <a href="https://codeconsultingstudio.com/work/plms"><img src="project-button-case-study.svg" alt="Case Study" width="132" height="30"></a>
     </td>
   </tr>
   <tr>
@@ -64,7 +65,7 @@ My work combines full-stack development, software architecture, security, access
       <em>Full-Stack Development · Transactional Systems</em><br>
       A multi-role ordering platform featuring stock management, transactional checkout and geographical pharmacy discovery.<br>
       <sub>Next.js · React · Firebase · Firestore · Leaflet</sub><br>
-      <a href="https://github.com/lubiejewskidaniel/CPOOP"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a>
+      <a href="https://github.com/lubiejewskidaniel/CPOOP"><img src="project-button-source.svg" alt="Source Code" width="128" height="30"></a> &nbsp; <a href="https://github.com/lubiejewskidaniel/lubiejewskidaniel/blob/main/ENGINEERING-CASE-STUDIES.md#community-pharmacies-online-ordering-platform"><img src="project-button-case-study.svg" alt="Case Study" width="132" height="30"></a>
     </td>
   </tr>
 </table>
@@ -93,7 +94,7 @@ My work combines full-stack development, software architecture, security, access
     <td>
       <strong>TakBlisko</strong> · <em>In development · Early-access website</em><br>
       A location-based digital platform designed to connect communities, local businesses and services across Poland.<br>
-      <a href="https://www.takblisko.pl"><img src="project-button-website.svg" alt="Live Website" width="132" height="30"></a>
+      <a href="https://www.takblisko.pl"><img src="project-button-website.svg" alt="Live Website" width="132" height="30"></a> &nbsp; <a href="https://codeconsultingstudio.com/work/takblisko"><img src="project-button-case-study.svg" alt="Case Study" width="132" height="30"></a>
     </td>
   </tr>
 </table>
@@ -118,17 +119,18 @@ My work combines full-stack development, software architecture, security, access
 
 ## Engineering Activity
 
-<p align="center"><a href="https://github.com/lubiejewskidaniel?tab=repositories"><img src="engineering-activity.svg" width="100%" alt="Public GitHub repository, star and follower statistics"></a></p>
+<p align="center"><a href="https://github.com/lubiejewskidaniel?tab=repositories"><img src="engineering-activity.svg" width="100%" alt="Public GitHub repository, star and follower statistics; primary languages and monthly authored commits on public default branches"></a></p>
 
-<sub>Public GitHub data only. See the [native contribution graph](https://github.com/lubiejewskidaniel#js-contribution-activity-description) for activity history.</sub>
+<sub>Public GitHub data only. Monthly commit counts cover owned, public non-fork repositories on their default branches (current month to date). They are not the full GitHub contribution total. See the [native contribution graph](https://github.com/lubiejewskidaniel#js-contribution-activity-description) for activity history.</sub>
 
-## Research & Education
+## Professional Journey
 
-**University of Hertfordshire**  
-MSc Software Engineering · 2026–Present
-
-**Solent University**  
-BSc (Hons) Computing · First-Class Honours · 2026
+<table align="center">
+  <tr><td align="center" width="160"><strong>2026–Present</strong></td><td><strong>MSc Software Engineering</strong><br>University of Hertfordshire · Responsible technology and advanced software engineering</td></tr>
+  <tr><td align="center"><strong>2026</strong></td><td><strong>BSc (Hons) Computing · First-Class Honours</strong><br>Solent University · Applied security research and software engineering</td></tr>
+  <tr><td align="center"><strong>2025–2026</strong></td><td><strong>Industry Project &amp; Applied Research</strong><br>Agile team leadership, full-stack development and research evaluation</td></tr>
+  <tr><td align="center"><strong>2022</strong></td><td><strong>Academic Computing Journey</strong><br>Foundation Year at Solent University</td></tr>
+</table>
 
 ### Research
 
@@ -168,6 +170,8 @@ Research interests include coercion-resistant access architectures, user-centred
     </tbody>
   </table>
 </div>
+
+<p align="center"><img src="engineering-standards.svg" width="100%" alt="Engineering practices: secure by design, accessibility, software testing, modular architecture, CI/CD and documentation"></p>
 
 ## Latest Engineering Articles
 
